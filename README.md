@@ -9,8 +9,5 @@ Generative Agent Simulation
 
 ## 실행 방법
 ```bash
-# 의존성 라이브러리 설치
-pip install -r requirement.txt
-
 # 시뮬레이션 실행
 PYTHONPATH=. python3 main.py
